@@ -1,34 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" role="img" aria-labelledby="title">
-  <title id="title">A thin violet wave with a small three-star constellation, closing the profile</title>
-
-  <style>
-    .twinkle { animation: twinkle 5s ease-in-out infinite; }
-    .t2 { animation-delay: 1.6s; }
-    @keyframes twinkle { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
-    @media (prefers-reduced-motion: reduce) { .twinkle { animation: none; opacity: .8; } }
-  </style>
-
-  <defs>
-    <!-- Fades to nothing at both ends so it sits well on light and dark pages -->
-    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#7C3AED" stop-opacity="0"/>
-      <stop offset=".3" stop-color="#7C3AED" stop-opacity=".7"/>
-      <stop offset=".5" stop-color="#A78BFA" stop-opacity=".9"/>
-      <stop offset=".7" stop-color="#7C3AED" stop-opacity=".7"/>
-      <stop offset="1" stop-color="#312E81" stop-opacity="0"/>
-    </linearGradient>
-    <radialGradient id="glow">
-      <stop offset="0" stop-color="#A78BFA" stop-opacity=".6"/>
-      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-
-  <path d="M0 74 C 200 58 380 92 620 72 S 1010 56 1200 76" fill="none" stroke="url(#line)" stroke-width="1" opacity=".35"/>
-  <path d="M0 64 C 180 44 360 84 600 62 S 1020 42 1200 66" fill="none" stroke="url(#line)" stroke-width="1.5"/>
-
-  <!-- Echo of the banner's rising constellation -->
-  <path d="M560 40 L596 28 L640 18" fill="none" stroke="#A78BFA" stroke-opacity=".55" stroke-width="1.2" stroke-linecap="round"/>
-  <circle cx="560" cy="40" r="7" fill="url(#glow)"/><circle cx="560" cy="40" r="2" fill="#7C3AED"/>
-  <g class="twinkle"><circle cx="596" cy="28" r="7" fill="url(#glow)"/><circle cx="596" cy="28" r="2" fill="#A78BFA"/></g>
-  <g class="twinkle t2"><circle cx="640" cy="18" r="10" fill="url(#glow)"/><circle cx="640" cy="18" r="2.6" fill="#7C3AED"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-labelledby="t">
+<title id="t">Always curious. Always building.</title>
+<style>
+@font-face{font-family:'NRI';src:url(data:font/woff2;base64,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) format('woff2');}
+.p{font-family:'NRI',Georgia, serif;font-size:38px;fill:#EDE9FE;}
+.twinkle{animation:tw 5s ease-in-out infinite;}
+@keyframes tw{0%,100%{opacity:.4;}50%{opacity:1;}}
+@media (prefers-reduced-motion: reduce){.twinkle{animation:none;}}
+</style>
+<defs>
+<linearGradient id="bg" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0D0B1E"/><stop offset=".5" stop-color="#1E163D"/><stop offset="1" stop-color="#312E81"/></linearGradient>
+<radialGradient id="neb" cx=".5" cy="1.1" r=".6"><stop offset="0" stop-color="#7C3AED" stop-opacity=".4"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></radialGradient>
+<radialGradient id="gl"><stop offset="0" stop-color="#A78BFA" stop-opacity=".55"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></radialGradient>
+<radialGradient id="body" cx=".34" cy=".28" r=".82"><stop offset="0" stop-color="#EDE9FE"/><stop offset=".45" stop-color="#A78BFA"/><stop offset="1" stop-color="#7C3AED"/></radialGradient>
+<clipPath id="card"><rect width="1200" height="190" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<rect width="1200" height="190" fill="url(#bg)"/>
+<rect width="1200" height="190" fill="url(#neb)"/>
+<g fill="#EDE9FE"><circle cx="743" cy="134" r="0.6" opacity="0.54"/><circle cx="920" cy="54" r="0.6" opacity="0.56"/><circle cx="151" cy="90" r="0.8" opacity="0.35"/><circle cx="138" cy="54" r="0.8" opacity="0.36"/><circle cx="231" cy="155" r="1.2" opacity="0.26"/><circle cx="945" cy="36" r="1.2" opacity="0.25"/><circle cx="22" cy="155" r="0.8" opacity="0.51"/><circle cx="1134" cy="41" r="0.8" opacity="0.32"/><circle cx="1135" cy="101" r="0.8" opacity="0.27"/><circle cx="1144" cy="46" r="1.2" opacity="0.32"/><circle cx="439" cy="41" r="0.8" opacity="0.31"/><circle cx="405" cy="146" r="0.6" opacity="0.44"/><circle cx="841" cy="25" r="1" opacity="0.53"/><circle cx="578" cy="65" r="1.2" opacity="0.39"/><circle cx="224" cy="56" r="0.6" opacity="0.58"/><circle cx="435" cy="79" r="1.2" opacity="0.35"/><circle cx="691" cy="15" r="0.6" opacity="0.48"/><circle cx="744" cy="169" r="0.6" opacity="0.50"/><circle cx="1098" cy="167" r="1" opacity="0.40"/><circle cx="1056" cy="55" r="1.2" opacity="0.24"/><circle cx="888" cy="143" r="1" opacity="0.21"/><circle cx="1117" cy="29" r="1" opacity="0.41"/><circle cx="441" cy="38" r="1" opacity="0.57"/><circle cx="652" cy="65" r="1" opacity="0.32"/><circle cx="947" cy="116" r="1" opacity="0.60"/><circle cx="207" cy="22" r="1.2" opacity="0.21"/><circle cx="879" cy="70" r="1" opacity="0.38"/><circle cx="509" cy="23" r="0.6" opacity="0.52"/><circle cx="408" cy="48" r="0.8" opacity="0.45"/><circle cx="934" cy="31" r="1.2" opacity="0.35"/></g>
+<path d="M118 128 L166 104 L214 116 L262 78" fill="none" stroke="#A78BFA" stroke-opacity=".5" stroke-width="1.3"/>
+<circle cx="118" cy="128" r="8" fill="url(#gl)"/><circle cx="118" cy="128" r="2.2" fill="#EDE9FE"/><circle cx="166" cy="104" r="8" fill="url(#gl)"/><circle cx="166" cy="104" r="2.2" fill="#EDE9FE"/><circle cx="214" cy="116" r="8" fill="url(#gl)"/><circle cx="214" cy="116" r="2.2" fill="#EDE9FE"/><circle cx="262" cy="78" r="8" fill="url(#gl)"/><circle cx="262" cy="78" r="2.2" fill="#EDE9FE"/>
+<g transform="translate(1050 92) rotate(-18)">
+<ellipse rx="54" ry="13" fill="none" stroke="#C4B5FD" stroke-opacity=".6" stroke-width="4"/>
+<circle r="25" fill="url(#body)"/>
+<path d="M-54 0a54 13 0 0 0 108 0" fill="none" stroke="#C4B5FD" stroke-opacity=".75" stroke-width="4"/>
+</g>
+<path class="twinkle" d="M330 55 Q330 60 335 60 Q330 60 330 65 Q330 60 325 60 Q330 60 330 55Z" fill="#EDE9FE"/>
+<path class="twinkle" style="animation-delay:2s" d="M930 146 Q930 150 934 150 Q930 150 930 154 Q930 150 926 150 Q930 150 930 146Z" fill="#EDE9FE"/>
+<text x="600" y="108" text-anchor="middle" class="p">Always curious. Always building.</text>
+</g>
+<rect x=".75" y=".75" width="1198.5" height="188.5" rx="27.25" fill="none" stroke="#A78BFA" stroke-opacity=".22" stroke-width="1.5"/>
 </svg>
