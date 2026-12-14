@@ -6,7 +6,7 @@
 
 ### <img src="./assets/star.svg" width="18" alt="" /> A little about me
 
-I'm a computer science graduate (4.0 GPA) who builds software that makes money and data easier to understand. A summer on the Fixed Income Technology team at Janus Henderson showed me how much careful engineering matters when real decisions rest on the numbers, and I've been building finance tools ever since. I like code that is tested, honest about what it knows, and kind to the next person who reads it.
+I'm a computer science graduate (4.0 GPA) who builds software that makes financial data easier to understand. A summer on the Fixed Income Technology team at Janus Henderson showed me how much careful engineering matters when real decisions rest on the numbers, and I've been building finance tools ever since. I like code that is tested, honest about what it knows, and kind to the next person who reads it.
 
 <p>
   <img src="./assets/highlights.svg" alt="4.0 GPA, B.S. Computer Science. UT Arlington, graduated December 2026. Janus Henderson, Fixed Income Tech intern. Software and data for finance." />
@@ -74,15 +74,6 @@ Also in orbit: [Research Migration Lab](https://aweksha.github.io/research-migra
 <p>
   <img src="./assets/tech.svg" alt="Languages: Python, TypeScript, C#, JavaScript, Java, C, SQL. Frameworks and development: Angular, React, .NET, FastAPI, Node.js, Express, Tailwind CSS, Vite. Data, cloud and engineering tools: PostgreSQL, Snowflake, SQLite, pandas, scikit-learn, Docker, Azure DevOps, GitHub Actions, Git." />
 </p>
-
-<p><img src="./assets/divider.svg" width="100%" alt="" /></p>
-
-### <img src="./assets/star.svg" width="18" alt="" /> A little progress every day
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aweksha/Aweksha/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Aweksha/Aweksha/output/snake-light.svg" width="100%" alt="A snake moving across Aweksha's contribution graph, eating each day's contributions" />
-</picture>
 
 <p><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
