@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" role="img" aria-labelledby="title">
+  <title id="title">A thin violet wave with a small three-star constellation, closing the profile</title>
+
+  <style>
+    .twinkle { animation: twinkle 5s ease-in-out infinite; }
+    .t2 { animation-delay: 1.6s; }
+    @keyframes twinkle { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .twinkle { animation: none; opacity: .8; } }
+  </style>
+
+  <defs>
+    <!-- Fades to nothing at both ends so it sits well on light and dark pages -->
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0"/>
+      <stop offset=".3" stop-color="#7C3AED" stop-opacity=".7"/>
+      <stop offset=".5" stop-color="#A78BFA" stop-opacity=".9"/>
+      <stop offset=".7" stop-color="#7C3AED" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#312E81" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#A78BFA" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <path d="M0 74 C 200 58 380 92 620 72 S 1010 56 1200 76" fill="none" stroke="url(#line)" stroke-width="1" opacity=".35"/>
+  <path d="M0 64 C 180 44 360 84 600 62 S 1020 42 1200 66" fill="none" stroke="url(#line)" stroke-width="1.5"/>
+
+  <!-- Echo of the banner's rising constellation -->
+  <path d="M560 40 L596 28 L640 18" fill="none" stroke="#A78BFA" stroke-opacity=".55" stroke-width="1.2" stroke-linecap="round"/>
+  <circle cx="560" cy="40" r="7" fill="url(#glow)"/><circle cx="560" cy="40" r="2" fill="#7C3AED"/>
+  <g class="twinkle"><circle cx="596" cy="28" r="7" fill="url(#glow)"/><circle cx="596" cy="28" r="2" fill="#A78BFA"/></g>
+  <g class="twinkle t2"><circle cx="640" cy="18" r="10" fill="url(#glow)"/><circle cx="640" cy="18" r="2.6" fill="#7C3AED"/></g>
+</svg>
